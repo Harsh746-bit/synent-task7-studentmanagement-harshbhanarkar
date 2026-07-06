@@ -1,0 +1,16 @@
+[
+    {
+        "roll_no": "1",
+        "name": "h",
+        "age": "20",
+        "course": "python",
+        "cgpa": "8.25"
+    },
+    {
+        "roll_no": "101",
+        "name": "Harsh",
+        "age": "20",
+        "course": "Cpp",
+        "cgpa": "8.45"
+    }
+]
